@@ -1,0 +1,24 @@
+services:
+  np_db:
+    build: ./DB    
+  np_backend:
+    build: ./backend
+    ports:
+      - "3001:3001"
+    depends_on:
+      np_db:
+        condition: service_started
+
+  np_frontend:
+    build: ./frontend
+    ports:
+      - "3000:3000"
+    depends_on:
+      np_backend:
+        condition: service_started
+      np_db:
+        condition: service_started
+
+
+
+  

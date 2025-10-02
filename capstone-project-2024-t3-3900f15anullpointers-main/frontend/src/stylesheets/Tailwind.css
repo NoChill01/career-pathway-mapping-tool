@@ -1,0 +1,101 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg-header: color-mix(in srgb, #fff, #181d1f 5%);
+  --bg-gray: #DADADA;
+  --bg-green: #60A917;
+  --bg-green-cell: #B9F1B0;
+  --bg-amber-cell: #FFE69B;
+  --bg-red-cell: #FFBDBD;
+  --bg-disabled: #efefef;
+  --button-green: #4E8A13;
+  --button-green-hover: #527B14;
+  --button-green-active: #36510D;
+  --button-red: #D80000;
+  --button-red-hover: #C70000;
+  --button-red-active: #A60000;
+  --text-gray: #808080;
+  --text-hover: #4e7613;
+  --ham-gray: #334155;
+  --ham-gray-hover: #1E293B;
+  --ham-gray-active: #0F172A;
+  --text-color: #000000;
+  --form-text: #000000;
+  --border-color: #b6b5b5;
+  --range-color: #4E8A13;
+  }
+  
+.dark {
+  --bg-header: color-mix(in srgb, #fff, #181d1f 53%);
+  --bg-gray: #323e4f;
+  --bg-green: #0F5132;
+  --button-green: #0d4028;
+  --bg-green-cell: #0F5132;
+  --bg-amber-cell: #9D8400;
+  --bg-red-cell: #B10202;
+  --button-green-hover: #0C3E26;
+  --button-green-active: #0B3924;
+  --button-red: #D80000;
+  --button-red-hover: #C70000;
+  --button-red-active: #A60000;
+  --text-gray: #D1D5DB;
+  --text-hover: #66981a;
+  --ham-gray: #FFFFFF;
+  --ham-gray-hover: #D1D5DB;
+  --ham-gray-active: #898c90;
+  --text-color: #ffffff;
+  --range-color: #1b925b;
+}
+
+.custom-header-title {
+  font-size: 1.25rem;
+  font-weight: 600;
+  text-decoration: underline;
+}
+
+.custom-header-column{
+  font-weight: bold;
+}
+
+.ag-root {
+  --ag-header-background-color: var(--bg-header);
+}
+
+.Green-Cell {
+  background-color: var(--bg-green-cell);
+}
+.Amber-Cell {
+  background-color: var(--bg-amber-cell);
+}
+.Red-Cell {
+  background-color: var(--bg-red-cell);
+}
+
+input[type="text"],
+input[type="number"],
+input::placeholder,
+textarea::placeholder,
+textarea,
+div.select__control,
+div.select__single-value,
+div.select__menu,
+div.select__placeholder {
+  color: var(--form-text);
+}
+
+textarea,
+input[type="text"] {
+  background-color: white;
+}
+
+div.select__control--is-disabled {
+  background-color: var(--bg-disabled);
+}
+
+textarea:disabled,
+input:disabled {
+  background-color: var(--bg-disabled);
+  cursor: not-allowed;
+}

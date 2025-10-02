@@ -1,0 +1,81 @@
+{
+  "name": "capstone-project-2024-t3-3900f15anullpointers",
+  "version": "0.1.0",
+  "private": true,
+  "proxy": "http://127.0.0.1:5000",
+  "dependencies": {
+    "@heroicons/react": "^2.1.5",
+    "@testing-library/jest-dom": "^5.17.0",
+    "@testing-library/react": "^16.0.1",
+    "@testing-library/user-event": "^13.5.0",
+    "@types/js-cookie": "^3.0.6",
+    "@types/react-select": "^5.0.0",
+    "ag-grid-community": "^32.2.1",
+    "ag-grid-react": "^32.2.1",
+    "axios": "^1.7.7",
+    "file-saver": "^2.0.5",
+    "js-cookie": "^3.0.5",
+    "nth-check": "^2.1.1",
+    "papaparse": "^5.4.1",
+    "postcss": "^8.4.49",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-router-dom": "^6.26.2",
+    "react-scripts": "^5.0.1",
+    "react-select": "^5.8.1",
+    "react-toastify": "^10.0.6",
+    "react-toggle-dark-mode": "^1.1.1",
+    "resolve-url-loader": "^5.0.0",
+    "typescript": "^4.9.5",
+    "web-vitals": "^2.1.4"
+  },
+  "scripts": {
+    "start": "react-scripts start",
+    "build": "react-scripts build",
+    "test": "vitest",
+    "test:ui": "vitest --ui",
+    "eject": "react-scripts eject"
+  },
+  "eslintConfig": {
+    "extends": [
+      "react-app",
+      "react-app/jest"
+    ]
+  },
+  "browserslist": {
+    "production": [
+      ">0.2%",
+      "not dead",
+      "not op_mini all"
+    ],
+    "development": [
+      "last 1 chrome version",
+      "last 1 firefox version",
+      "last 1 safari version"
+    ]
+  },
+  "devDependencies": {
+    "@testing-library/jest-dom": "^6.6.3",
+    "@testing-library/react": "^14.2.0",
+    "@testing-library/user-event": "^14.5.2",
+    "@types/file-saver": "^2.0.7",
+    "@types/js-cookie": "^3.0.6",
+    "@types/node": "^22.9.0",
+    "@types/papaparse": "^5.3.15",
+    "@types/react": "^18.3.11",
+    "@types/react-dom": "^18.3.1",
+    "@vitest/ui": "^2.1.4",
+    "autoprefixer": "^10.4.20",
+    "jsdom": "^24.0.0",
+    "postcss": "^8.4.49",
+    "react-scripts": "^5.0.1",
+    "react-select-event": "^5.5.1",
+    "tailwindcss": "^3.4.14",
+    "vitest": "^2.1.4"
+  },
+  "overrides": {
+    "nth-check": "$nth-check",
+    "postcss": "^8.4.49",
+    "resolve-url-loader": "^5.0.0"
+  }
+}
